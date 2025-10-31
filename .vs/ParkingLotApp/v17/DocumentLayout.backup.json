@@ -1,0 +1,444 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\controllers\\parkingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:controllers\\parkingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\service\\iparkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:service\\iparkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\service\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:service\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\floorstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\floorstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\spotstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\spotstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\service\\parkinglot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:service\\parkinglot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\model\\parkingfloor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\model\\parkingfloor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\model\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\model\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\model\\gate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\model\\gate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\spotresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\spotresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\spotrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\spotrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\floorresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\floorresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\floorrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\floorrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\parkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\parkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\factory\\paymentstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\factory\\paymentstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\factory\\pricingstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\factory\\pricingstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\unparkresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\unparkresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\unparkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\unparkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\dto\\parkresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:dto\\parkresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\domain\\enums\\gatetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:domain\\enums\\gatetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\parkinglotapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:parkinglotapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|d:\\amit\\project\\parkinglotmgmt\\parkinglotapp\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CDEA68-3656-4CC5-B1C2-86F94C9235A0}|ParkingLotApp.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SpotStatusDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotStatusDto.cs",
+              "RelativeDocumentMoniker": "DTO\\SpotStatusDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotStatusDto.cs",
+              "RelativeToolTip": "DTO\\SpotStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:22:56.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FloorStatusDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorStatusDto.cs",
+              "RelativeDocumentMoniker": "DTO\\FloorStatusDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorStatusDto.cs",
+              "RelativeToolTip": "DTO\\FloorStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:22:37.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParkingFloor.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\ParkingFloor.cs",
+              "RelativeDocumentMoniker": "Domain\\model\\ParkingFloor.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\ParkingFloor.cs",
+              "RelativeToolTip": "Domain\\model\\ParkingFloor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:11:00.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IParkingService.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\IParkingService.cs",
+              "RelativeDocumentMoniker": "service\\IParkingService.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\IParkingService.cs",
+              "RelativeToolTip": "service\\IParkingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:32:58.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ParkingService.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\ParkingService.cs",
+              "RelativeDocumentMoniker": "service\\ParkingService.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\ParkingService.cs",
+              "RelativeToolTip": "service\\ParkingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:35:59.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParkingController.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Controllers\\ParkingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParkingController.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Controllers\\ParkingController.cs",
+              "RelativeToolTip": "Controllers\\ParkingController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:30:38.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ParkingSpot.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\ParkingSpot.cs",
+              "RelativeDocumentMoniker": "Domain\\model\\ParkingSpot.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\ParkingSpot.cs",
+              "RelativeToolTip": "Domain\\model\\ParkingSpot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwBIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:13:32.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Gate.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\Gate.cs",
+              "RelativeDocumentMoniker": "Domain\\model\\Gate.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\model\\Gate.cs",
+              "RelativeToolTip": "Domain\\model\\Gate.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:13:38.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParkingLot.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\ParkingLot.cs",
+              "RelativeDocumentMoniker": "service\\ParkingLot.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\service\\ParkingLot.cs",
+              "RelativeToolTip": "service\\ParkingLot.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:31:21.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SpotResponseDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotResponseDto.cs",
+              "RelativeDocumentMoniker": "DTO\\SpotResponseDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotResponseDto.cs",
+              "RelativeToolTip": "DTO\\SpotResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:55:26.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SpotRequestDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotRequestDto.cs",
+              "RelativeDocumentMoniker": "DTO\\SpotRequestDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\SpotRequestDto.cs",
+              "RelativeToolTip": "DTO\\SpotRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:54:49.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FloorResponseDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorResponseDto.cs",
+              "RelativeDocumentMoniker": "DTO\\FloorResponseDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorResponseDto.cs",
+              "RelativeToolTip": "DTO\\FloorResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:54:30.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FloorRequestDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorRequestDto.cs",
+              "RelativeDocumentMoniker": "DTO\\FloorRequestDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\FloorRequestDto.cs",
+              "RelativeToolTip": "DTO\\FloorRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:54:03.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:19:49.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ParkRequestDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\ParkRequestDto.cs",
+              "RelativeDocumentMoniker": "DTO\\ParkRequestDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\ParkRequestDto.cs",
+              "RelativeToolTip": "DTO\\ParkRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:33:41.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:39:44.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentStrategyFactory.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\factory\\PaymentStrategyFactory.cs",
+              "RelativeDocumentMoniker": "Domain\\factory\\PaymentStrategyFactory.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\factory\\PaymentStrategyFactory.cs",
+              "RelativeToolTip": "Domain\\factory\\PaymentStrategyFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:43:14.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PricingStrategyFactory.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\factory\\PricingStrategyFactory.cs",
+              "RelativeDocumentMoniker": "Domain\\factory\\PricingStrategyFactory.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\factory\\PricingStrategyFactory.cs",
+              "RelativeToolTip": "Domain\\factory\\PricingStrategyFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:43:29.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-04T14:42:31.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-04T14:42:49.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnparkResponseDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\UnparkResponseDto.cs",
+              "RelativeDocumentMoniker": "DTO\\UnparkResponseDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\UnparkResponseDto.cs",
+              "RelativeToolTip": "DTO\\UnparkResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:35:16.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UnparkRequestDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\UnparkRequestDto.cs",
+              "RelativeDocumentMoniker": "DTO\\UnparkRequestDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\UnparkRequestDto.cs",
+              "RelativeToolTip": "DTO\\UnparkRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:34:42.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ParkResponseDto.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\ParkResponseDto.cs",
+              "RelativeDocumentMoniker": "DTO\\ParkResponseDto.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\DTO\\ParkResponseDto.cs",
+              "RelativeToolTip": "DTO\\ParkResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:34:01.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GateType.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\enums\\GateType.cs",
+              "RelativeDocumentMoniker": "Domain\\enums\\GateType.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\Domain\\enums\\GateType.cs",
+              "RelativeToolTip": "Domain\\enums\\GateType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:21:05.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:19:44.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ParkingLotApp.csproj",
+              "DocumentMoniker": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\ParkingLotApp.csproj",
+              "RelativeDocumentMoniker": "ParkingLotApp.csproj",
+              "ToolTip": "D:\\AMIT\\Project\\ParkingLotMgmt\\ParkingLotApp\\ParkingLotApp.csproj",
+              "RelativeToolTip": "ParkingLotApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-04T14:05:10.113Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
